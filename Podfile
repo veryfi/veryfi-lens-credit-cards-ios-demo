@@ -8,7 +8,7 @@ target 'LensCreditCardsDemo' do
   use_frameworks!
 
   # Pods for LensCreditCardsDemo
-  pod 'VeryfiLens-CreditCards', '3.0.29.4'
+  pod 'VeryfiLens-CreditCards', '3.0.31.5'
 
 end
 
